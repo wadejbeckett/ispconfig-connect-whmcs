@@ -199,6 +199,16 @@ established on a live install, and its §6 is the settled, evidence-backed accou
 servers page does and does not let a third-party module do. For project status and what is planned
 next, see [`docs/ROADMAP.md`](docs/ROADMAP.md).
 
+## Support this project
+
+ISPConfig Connect for WHMCS is free software from Noiz. If it is useful to you, the main way to support its development is a donation in Monero (XMR):
+
+```text
+44BtMn9izxH8mK2yFbSdY6Di7TNobkLbnHdZ6gZQjukCME5vsNhtPRtH4TcVkDHKHLhSpAJbsjv8gCdYuSZVMpXgMkUC1hV
+```
+
+You can also help by reporting bugs, sending fixes or starring the repository.
+
 ## License
 
 GPLv3 — see [`LICENSE`](LICENSE). Any fork or derivative stays open.
