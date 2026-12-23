@@ -211,7 +211,10 @@ You can also help by reporting bugs, sending fixes or starring the repository.
 
 ## License
 
-GPLv3 — see [`LICENSE`](LICENSE). Any fork or derivative stays open.
+[GPL-3.0-or-later](LICENSE). Include the licence when copying the module.
+
+Run `tools/build-zip.sh` to package the committed files in `build/`. The
+archive contains `servers/ispconfigconnect/` for extraction under `modules/`.
 
 ## Acknowledgements
 
